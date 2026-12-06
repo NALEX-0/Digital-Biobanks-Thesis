@@ -1,0 +1,68 @@
+This is BibTeX, Version 0.99e (TeX Live 2026)
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: main.aux
+The style file: biblatex.bst
+A level-1 auxiliary file: front_matter/front_matter.aux
+A level-1 auxiliary file: body_matter/chapter1/chapter1.aux
+A level-1 auxiliary file: back_matter/back_matter.aux
+Reallocated glb_str_ptr (elt_size=4) to 20 items from 10.
+Reallocated global_strs (elt_size=200001) to 20 items from 10.
+Reallocated glb_str_end (elt_size=4) to 20 items from 10.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated wiz_functions (elt_size=4) to 6000 items from 3000.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Database file #1: main-blx.bib
+Database file #2: thesis.bib
+Biblatex version: 3.21
+Reallocated wiz_functions (elt_size=4) to 9000 items from 6000.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+You've used 7 entries,
+            6402 wiz_defined-function locations,
+            1240 strings with 9681 characters,
+and the built_in function-call counts, 43605 in all, are:
+= -- 3297
+> -- 810
+< -- 322
++ -- 1151
+- -- 254
+* -- 2836
+:= -- 4567
+add.period$ -- 0
+call.type$ -- 7
+change.case$ -- 177
+chr.to.int$ -- 68
+cite$ -- 12
+duplicate$ -- 4518
+empty$ -- 3793
+format.name$ -- 374
+if$ -- 9143
+int.to.chr$ -- 0
+int.to.str$ -- 20
+missing$ -- 0
+newline$ -- 196
+num.names$ -- 386
+pop$ -- 2137
+preamble$ -- 1
+purify$ -- 206
+quote$ -- 0
+skip$ -- 1488
+stack$ -- 0
+substring$ -- 5652
+swap$ -- 998
+text.length$ -- 194
+text.prefix$ -- 6
+top$ -- 1
+type$ -- 226
+warning$ -- 0
+while$ -- 575
+width$ -- 0
+write$ -- 190
