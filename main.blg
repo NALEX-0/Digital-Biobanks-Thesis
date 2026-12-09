@@ -4,6 +4,11 @@ The top-level auxiliary file: main.aux
 The style file: biblatex.bst
 A level-1 auxiliary file: front_matter/front_matter.aux
 A level-1 auxiliary file: body_matter/chapter1/chapter1.aux
+A level-1 auxiliary file: body_matter/chapter2/chapter2.aux
+A level-1 auxiliary file: body_matter/chapter3/chapter3.aux
+A level-1 auxiliary file: body_matter/chapter4/chapter4.aux
+A level-1 auxiliary file: body_matter/chapter5/chapter5.aux
+A level-1 auxiliary file: body_matter/chapter6/chapter6.aux
 A level-1 auxiliary file: back_matter/back_matter.aux
 Reallocated glb_str_ptr (elt_size=4) to 20 items from 10.
 Reallocated global_strs (elt_size=200001) to 20 items from 10.
@@ -27,7 +32,7 @@ Reallocated wiz_functions (elt_size=4) to 9000 items from 6000.
 Reallocated singl_function (elt_size=4) to 100 items from 50.
 You've used 7 entries,
             6402 wiz_defined-function locations,
-            1240 strings with 9681 characters,
+            1245 strings with 9846 characters,
 and the built_in function-call counts, 43605 in all, are:
 = -- 3297
 > -- 810

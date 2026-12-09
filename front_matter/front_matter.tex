@@ -1,12 +1,26 @@
 % Front matter
 \maketitle
-\pagenumbering{roman}
-\tableofcontents
-\clearpage
 
-\chapter*{Abstract}
+\selectlanguage{greek}
+\chapter*{Περίληψη}
+\addcontentsline{toc}{chapter}{Περίληψη}
+
+\clearpage
 \selectlanguage{english}
-This thesis template is ready for the abstract and introductory material.
+\chapter*{Abstract}
 \addcontentsline{toc}{chapter}{Abstract}
 
 \clearpage
+\selectlanguage{greek}
+\chapter*{Ευχαριστίες}
+\addcontentsline{toc}{chapter}{Ευχαριστίες}
+
+\clearpage
+% Reduce the chapter-heading spacing for the contents title only.
+\begingroup
+\makeatletter
+\patchcmd{\@makeschapterhead}{\vspace*{50\p@}}{\vspace*{12\p@}}{}{}
+\patchcmd{\@makeschapterhead}{\vskip 40\p@}{\vskip 20\p@}{}{}
+\makeatother
+\tableofcontents
+\endgroup

@@ -86,7 +86,7 @@
 %% Page styles
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-\RequirePackage[a4paper, total={15cm, 20cm}]{geometry}
+\RequirePackage[a4paper, total={15cm, 20cm}, hcentering]{geometry}
 
 % https://latexref.xyz/_005craggedbottom.html
 \raggedbottom
