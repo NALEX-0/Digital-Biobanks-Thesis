@@ -17,180 +17,458 @@
 \endgroup
 
 \datalist[entry]{ynt/global//global/global/global}
-  \entry{lesk:1977}{inproceedings}{}{}
+  \entry{hewitt2013defining}{article}{}{}
     \name{author}{2}{}{%
-      {{hash=LM}{%
-         family={Lesk},
-         familyi={L\bibinitperiod},
-         given={Michael},
-         giveni={M\bibinitperiod},
+      {{hash=HR}{%
+         family={Hewitt},
+         familyi={H\bibinitperiod},
+         given={Robert},
+         giveni={R\bibinitperiod},
       }}%
-      {{hash=KB}{%
-         family={Kernighan},
-         familyi={K\bibinitperiod},
-         given={Brian},
-         giveni={B\bibinitperiod},
+      {{hash=WP}{%
+         family={Watson},
+         familyi={W\bibinitperiod},
+         given={Peter},
+         giveni={P\bibinitperiod},
       }}%
     }
-    \strng{namehash}{LMKB1}
-    \strng{fullhash}{LMKB1}
+    \strng{namehash}{HRWP1}
+    \strng{fullhash}{HRWP1}
     \field{labelnamesource}{author}
     \field{labeltitlesource}{title}
-    \field{sortinit}{1}
-    \field{sortinithash}{1}
-    \field{booktitle}{Proceedings of the 1977 National Computer Conference}
-    \field{pages}{879\bibrangedash 888}
-    \field{title}{Computer Typesetting of Technical Journals on {UNIX}}
+    \field{sortinit}{2}
+    \field{sortinithash}{2}
+    \verb{doi}
+    \verb 10.1089/bio.2013.0042
+    \endverb
+    \field{number}{5}
+    \field{pages}{309\bibrangedash 315}
+    \field{title}{Defining biobank}
+    \field{volume}{11}
     \field{langid}{english}
-    \list{location}{1}{%
-      {Dallas, Texas}%
-    }
-    \field{year}{1977}
+    \field{journaltitle}{Biopreservation and Biobanking}
+    \field{year}{2013}
   \endentry
 
-  \entry{knuth:1984}{article}{}{}
+  \entry{esr2015imaging}{article}{}{}
     \name{author}{1}{}{%
-      {{hash=KDE}{%
-         family={Knuth},
-         familyi={K\bibinitperiod},
-         given={Donald\bibnamedelima E.},
-         giveni={D\bibinitperiod\bibinitdelim E\bibinitperiod},
+      {{hash=E}{%
+         family={{European Society of Radiology}},
+         familyi={E\bibinitperiod},
       }}%
     }
-    \list{publisher}{1}{%
-      {Oxford University Press}%
-    }
-    \strng{namehash}{KDE1}
-    \strng{fullhash}{KDE1}
+    \strng{namehash}{E1}
+    \strng{fullhash}{E1}
     \field{labelnamesource}{author}
     \field{labeltitlesource}{title}
-    \field{sortinit}{1}
-    \field{sortinithash}{1}
-    \field{number}{2}
-    \field{pages}{97\bibrangedash 111}
-    \field{title}{Literate Programming}
-    \field{volume}{27}
+    \field{sortinit}{2}
+    \field{sortinithash}{2}
+    \verb{doi}
+    \verb 10.1007/s13244-015-0409-x
+    \endverb
+    \field{pages}{403\bibrangedash 410}
+    \field{title}{ESR Position Paper on Imaging Biobanks}
+    \field{volume}{6}
     \field{langid}{english}
-    \field{journaltitle}{The Computer Journal}
-    \field{year}{1984}
+    \field{journaltitle}{Insights into Imaging}
+    \field{year}{2015}
   \endentry
 
-  \entry{texbook}{book}{}{}
-    \name{author}{1}{}{%
-      {{hash=KDE}{%
-         family={Knuth},
-         familyi={K\bibinitperiod},
-         given={Donald\bibnamedelima E.},
-         giveni={D\bibinitperiod\bibinitdelim E\bibinitperiod},
+  \entry{im2019biobank}{incollection}{}{}
+    \name{author}{3}{}{%
+      {{hash=IK}{%
+         family={Im},
+         familyi={I\bibinitperiod},
+         given={Kyuseok},
+         giveni={K\bibinitperiod},
       }}%
-    }
-    \list{publisher}{1}{%
-      {Addison-Wesley Professional}%
-    }
-    \strng{namehash}{KDE1}
-    \strng{fullhash}{KDE1}
-    \field{labelnamesource}{author}
-    \field{labeltitlesource}{title}
-    \field{sortinit}{1}
-    \field{sortinithash}{1}
-    \field{title}{The {TeX} Book}
-    \field{langid}{english}
-    \field{year}{1986}
-  \endentry
-
-  \entry{latex2e}{book}{}{}
-    \name{author}{1}{}{%
-      {{hash=LL}{%
-         family={Lamport},
-         familyi={L\bibinitperiod},
-         given={Leslie},
-         giveni={L\bibinitperiod},
-      }}%
-    }
-    \list{publisher}{1}{%
-      {Addison Wesley}%
-    }
-    \strng{namehash}{LL1}
-    \strng{fullhash}{LL1}
-    \field{labelnamesource}{author}
-    \field{labeltitlesource}{title}
-    \field{sortinit}{1}
-    \field{sortinithash}{1}
-    \field{edition}{2}
-    \field{title}{{LaTeX}: a Document Preparation System}
-    \field{langid}{english}
-    \list{location}{1}{%
-      {Massachusetts}%
-    }
-    \field{year}{1994}
-  \endentry
-
-  \entry{latex:companion}{book}{}{}
-    \name{author}{5}{}{%
-      {{hash=MF}{%
-         family={Mittelbach},
-         familyi={M\bibinitperiod},
-         given={Frank},
-         giveni={F\bibinitperiod},
-      }}%
-      {{hash=GM}{%
-         family={Gossens},
+      {{hash=GD}{%
+         family={Gui},
          familyi={G\bibinitperiod},
-         given={Michel},
-         giveni={M\bibinitperiod},
-      }}%
-      {{hash=BJ}{%
-         family={Braams},
-         familyi={B\bibinitperiod},
-         given={Johannes},
-         giveni={J\bibinitperiod},
-      }}%
-      {{hash=CD}{%
-         family={Carlisle},
-         familyi={C\bibinitperiod},
-         given={David},
+         given={Dorina},
          giveni={D\bibinitperiod},
       }}%
-      {{hash=RC}{%
-         family={Rowley},
-         familyi={R\bibinitperiod},
-         given={Chris},
+      {{hash=YWH}{%
+         family={Yong},
+         familyi={Y\bibinitperiod},
+         given={William\bibnamedelima H.},
+         giveni={W\bibinitperiod\bibinitdelim H\bibinitperiod},
+      }}%
+    }
+    \name{editor}{1}{}{%
+      {{hash=YWH}{%
+         family={Yong},
+         familyi={Y\bibinitperiod},
+         given={William\bibnamedelima H.},
+         giveni={W\bibinitperiod\bibinitdelim H\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {Humana Press}%
+    }
+    \strng{namehash}{IK+1}
+    \strng{fullhash}{IKGDYWH1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{sortinit}{2}
+    \field{sortinithash}{2}
+    \field{booktitle}{Biobanking}
+    \verb{doi}
+    \verb 10.1007/978-1-4939-8935-5_3
+    \endverb
+    \field{pages}{17\bibrangedash 29}
+    \field{series}{Methods in Molecular Biology}
+    \field{title}{An Introduction to Hardware, Software, and Other Information Technology Needs of Biomedical Biobanks}
+    \field{volume}{1897}
+    \field{langid}{english}
+    \field{year}{2019}
+  \endentry
+
+  \entry{malsagova2020}{article}{}{}
+    \name{author}{7}{}{%
+      {{hash=MK}{%
+         family={Malsagova},
+         familyi={M\bibinitperiod},
+         given={Kristina},
+         giveni={K\bibinitperiod},
+      }}%
+      {{hash=KA}{%
+         family={Kopylov},
+         familyi={K\bibinitperiod},
+         given={Artur},
+         giveni={A\bibinitperiod},
+      }}%
+      {{hash=SA}{%
+         family={Stepanov},
+         familyi={S\bibinitperiod},
+         given={Alexander},
+         giveni={A\bibinitperiod},
+      }}%
+      {{hash=BT}{%
+         family={Butkova},
+         familyi={B\bibinitperiod},
+         given={Tatyana},
+         giveni={T\bibinitperiod},
+      }}%
+      {{hash=SA}{%
+         family={Sinitsyna},
+         familyi={S\bibinitperiod},
+         given={Alexandra},
+         giveni={A\bibinitperiod},
+      }}%
+      {{hash=IA}{%
+         family={Izotov},
+         familyi={I\bibinitperiod},
+         given={Alexander},
+         giveni={A\bibinitperiod},
+      }}%
+      {{hash=KA}{%
+         family={Kaysheva},
+         familyi={K\bibinitperiod},
+         given={Anna},
+         giveni={A\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{MK+1}
+    \strng{fullhash}{MKKASABTSAIAKA1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{sortinit}{2}
+    \field{sortinithash}{2}
+    \verb{doi}
+    \verb 10.3390/diagnostics10070485
+    \endverb
+    \field{number}{7}
+    \field{pages}{485}
+    \field{title}{Biobanks---A Platform for Scientific and Biomedical Research}
+    \field{volume}{10}
+    \field{langid}{english}
+    \field{journaltitle}{Diagnostics}
+    \field{year}{2020}
+  \endentry
+
+  \entry{annaratone2021}{article}{}{}
+    \name{author}{16}{}{%
+      {{hash=AL}{%
+         family={Annaratone},
+         familyi={A\bibinitperiod},
+         given={Laura},
+         giveni={L\bibinitperiod},
+      }}%
+      {{hash=DPG}{%
+         family={De\bibnamedelima Palma},
+         familyi={D\bibinitperiod\bibinitdelim P\bibinitperiod},
+         given={Giuseppe},
+         giveni={G\bibinitperiod},
+      }}%
+      {{hash=BG}{%
+         family={Bonizzi},
+         familyi={B\bibinitperiod},
+         given={Giuseppina},
+         giveni={G\bibinitperiod},
+      }}%
+      {{hash=SA}{%
+         family={Sapino},
+         familyi={S\bibinitperiod},
+         given={Anna},
+         giveni={A\bibinitperiod},
+      }}%
+      {{hash=BG}{%
+         family={Botti},
+         familyi={B\bibinitperiod},
+         given={Gerardo},
+         giveni={G\bibinitperiod},
+      }}%
+      {{hash=BE}{%
+         family={Berrino},
+         familyi={B\bibinitperiod},
+         given={Enrico},
+         giveni={E\bibinitperiod},
+      }}%
+      {{hash=MC}{%
+         family={Mannelli},
+         familyi={M\bibinitperiod},
+         given={Chiara},
+         giveni={C\bibinitperiod},
+      }}%
+      {{hash=AP}{%
+         family={Arcella},
+         familyi={A\bibinitperiod},
+         given={Pamela},
+         giveni={P\bibinitperiod},
+      }}%
+      {{hash=DMS}{%
+         family={Di\bibnamedelima Martino},
+         familyi={D\bibinitperiod\bibinitdelim M\bibinitperiod},
+         given={Simona},
+         giveni={S\bibinitperiod},
+      }}%
+      {{hash=SA}{%
+         family={Steffan},
+         familyi={S\bibinitperiod},
+         given={Agostino},
+         giveni={A\bibinitperiod},
+      }}%
+      {{hash=DMG}{%
+         family={Daidone},
+         familyi={D\bibinitperiod},
+         given={Maria\bibnamedelima Grazia},
+         giveni={M\bibinitperiod\bibinitdelim G\bibinitperiod},
+      }}%
+      {{hash=CV}{%
+         family={Canzonieri},
+         familyi={C\bibinitperiod},
+         given={Vincenzo},
+         giveni={V\bibinitperiod},
+      }}%
+      {{hash=PB}{%
+         family={Parodi},
+         familyi={P\bibinitperiod},
+         given={Barbara},
+         giveni={B\bibinitperiod},
+      }}%
+      {{hash=PAV}{%
+         family={Paradiso},
+         familyi={P\bibinitperiod},
+         given={Angelo\bibnamedelima Virgilio},
+         giveni={A\bibinitperiod\bibinitdelim V\bibinitperiod},
+      }}%
+      {{hash=BM}{%
+         family={Barberis},
+         familyi={B\bibinitperiod},
+         given={Massimo},
+         giveni={M\bibinitperiod},
+      }}%
+      {{hash=MC}{%
+         family={Marchiò},
+         familyi={M\bibinitperiod},
+         given={Caterina},
          giveni={C\bibinitperiod},
       }}%
     }
-    \list{publisher}{1}{%
-      {Addison Wesley Professional}%
-    }
-    \strng{namehash}{MF+1}
-    \strng{fullhash}{MFGMBJCDRC1}
+    \strng{namehash}{AL+1}
+    \strng{fullhash}{ALDPGBGSABGBEMCAPDMSSADMGCVPBPAVBMMC1}
     \field{labelnamesource}{author}
     \field{labeltitlesource}{title}
     \field{sortinit}{2}
     \field{sortinithash}{2}
-    \field{edition}{2}
-    \field{title}{The {LaTeX} Companion}
+    \verb{doi}
+    \verb 10.1007/s00428-021-03151-0
+    \endverb
+    \field{number}{2}
+    \field{pages}{233\bibrangedash 246}
+    \field{title}{Basic principles of biobanking: from biological samples to precision medicine for patients}
+    \field{volume}{479}
     \field{langid}{english}
-    \field{year}{2004}
+    \field{journaltitle}{Virchows Archiv}
+    \field{year}{2021}
   \endentry
 
-  \entry{nn}{book}{}{}
-    \name{author}{1}{}{%
-      {{hash=DK}{%
-         family={Diamantaras},
-         familyi={D\bibinitperiod},
-         given={Konstantinos},
-         giveni={K\bibinitperiod},
+  \entry{watson2021virtual}{article}{}{}
+    \name{author}{3}{}{%
+      {{hash=WJW}{%
+         family={Watson},
+         familyi={W\bibinitperiod},
+         given={J.\bibnamedelima W.},
+         giveni={J\bibinitperiod\bibinitdelim W\bibinitperiod},
+      }}%
+      {{hash=CG}{%
+         family={Clark},
+         familyi={C\bibinitperiod},
+         given={G.},
+         giveni={G\bibinitperiod},
+      }}%
+      {{hash=WDT}{%
+         family={Williams},
+         familyi={W\bibinitperiod},
+         given={D.\bibnamedelima T.},
+         giveni={D\bibinitperiod\bibinitdelim T\bibinitperiod},
       }}%
     }
-    \strng{namehash}{DK1}
-    \strng{fullhash}{DK1}
+    \strng{namehash}{WJW+1}
+    \strng{fullhash}{WJWCGWDT1}
     \field{labelnamesource}{author}
     \field{labeltitlesource}{title}
     \field{sortinit}{2}
     \field{sortinithash}{2}
-    \field{title}{Neural Networks}
+    \verb{doi}
+    \verb 10.20506/rst.40.1.3222
+    \endverb
+    \field{number}{1}
+    \field{pages}{253\bibrangedash 259}
+    \field{title}{The value of virtual biobanks for transparency purposes with respect to reagents and samples used during test development and validation}
+    \field{volume}{40}
     \field{langid}{english}
-    \field{year}{2007}
+    \field{journaltitle}{Revue Scientifique et Technique}
+    \field{year}{2021}
+  \endentry
+
+  \entry{isber2023}{book}{}{}
+    \name{author}{1}{}{%
+      {{hash=I}{%
+         family={{International Society for Biological and Environmental Repositories}},
+         familyi={I\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{2}{%
+      {International Society for Biological}%
+      {Environmental Repositories}%
+    }
+    \strng{namehash}{I1}
+    \strng{fullhash}{I1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{sortinit}{2}
+    \field{sortinithash}{2}
+    \field{edition}{5}
+    \field{title}{ISBER Best Practices for Repositories}
+    \verb{url}
+    \verb https://www.isber.org/page/BPR
+    \endverb
+    \field{langid}{english}
+    \field{year}{2023}
+  \endentry
+
+  \entry{alkhatib2024}{article}{}{}
+    \name{author}{2}{}{%
+      {{hash=AR}{%
+         family={Alkhatib},
+         familyi={A\bibinitperiod},
+         given={Ramez},
+         giveni={R\bibinitperiod},
+      }}%
+      {{hash=GKI}{%
+         family={Gaede},
+         familyi={G\bibinitperiod},
+         given={Karoline\bibnamedelima I.},
+         giveni={K\bibinitperiod\bibinitdelim I\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{ARGKI1}
+    \strng{fullhash}{ARGKI1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{sortinit}{2}
+    \field{sortinithash}{2}
+    \verb{doi}
+    \verb 10.3390/biotech13030034
+    \endverb
+    \field{number}{3}
+    \field{pages}{34}
+    \field{title}{Data Management in Biobanking: Strategies, Challenges, and Future Directions}
+    \field{volume}{13}
+    \field{langid}{english}
+    \field{journaltitle}{BioTech}
+    \field{year}{2024}
+  \endentry
+
+  \entry{bukreeva2024}{article}{}{}
+    \name{author}{8}{}{%
+      {{hash=BAS}{%
+         family={Bukreeva},
+         familyi={B\bibinitperiod},
+         given={Anastasiia\bibnamedelima S.},
+         giveni={A\bibinitperiod\bibinitdelim S\bibinitperiod},
+      }}%
+      {{hash=MKA}{%
+         family={Malsagova},
+         familyi={M\bibinitperiod},
+         given={Kristina\bibnamedelima A.},
+         giveni={K\bibinitperiod\bibinitdelim A\bibinitperiod},
+      }}%
+      {{hash=PDV}{%
+         family={Petrovskiy},
+         familyi={P\bibinitperiod},
+         given={Denis\bibnamedelima V.},
+         giveni={D\bibinitperiod\bibinitdelim V\bibinitperiod},
+      }}%
+      {{hash=BTV}{%
+         family={Butkova},
+         familyi={B\bibinitperiod},
+         given={Tatiana\bibnamedelima V.},
+         giveni={T\bibinitperiod\bibinitdelim V\bibinitperiod},
+      }}%
+      {{hash=NVI}{%
+         family={Nakhod},
+         familyi={N\bibinitperiod},
+         given={Valeriya\bibnamedelima I.},
+         giveni={V\bibinitperiod\bibinitdelim I\bibinitperiod},
+      }}%
+      {{hash=RVR}{%
+         family={Rudnev},
+         familyi={R\bibinitperiod},
+         given={Vladimir\bibnamedelima R.},
+         giveni={V\bibinitperiod\bibinitdelim R\bibinitperiod},
+      }}%
+      {{hash=IAA}{%
+         family={Izotov},
+         familyi={I\bibinitperiod},
+         given={Alexander\bibnamedelima A.},
+         giveni={A\bibinitperiod\bibinitdelim A\bibinitperiod},
+      }}%
+      {{hash=KAL}{%
+         family={Kaysheva},
+         familyi={K\bibinitperiod},
+         given={Anna\bibnamedelima L.},
+         giveni={A\bibinitperiod\bibinitdelim L\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{BAS+1}
+    \strng{fullhash}{BASMKAPDVBTVNVIRVRIAAKAL1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{sortinit}{2}
+    \field{sortinithash}{2}
+    \verb{doi}
+    \verb 10.3390/biology13120957
+    \endverb
+    \field{number}{12}
+    \field{pages}{957}
+    \field{title}{Biobank Digitalization: From Data Acquisition to Efficient Use}
+    \field{volume}{13}
+    \field{langid}{english}
+    \field{journaltitle}{Biology}
+    \field{year}{2024}
   \endentry
 \enddatalist
 \endinput
