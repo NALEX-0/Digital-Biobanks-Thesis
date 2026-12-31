@@ -86,6 +86,40 @@
 με φυσικά βιολογικά δείγματα
 \cite{bukreeva2024,watson2021virtual,esr2015imaging}.
 
+\begin{figure}[htbp]
+    \centering
+    \begin{tikzpicture}[
+        box/.style={
+            draw=blue!55!black, fill=blue!5, rounded corners=2pt,
+            text width=4.2cm, minimum height=1.05cm,
+            inner sep=4pt, align=center, font=\small
+        },
+        flow/.style={-{Stealth[length=2mm]}, thick, draw=blue!55!black}
+    ]
+        \node[box] (sample) at (0,0) {Φυσικό δείγμα ιστού};
+
+        \node[box] (record) at (-2.65,-1.7)
+            {Καταχώριση του δείγματος};
+        \node[box] (scan) at (2.65,-1.7)
+            {Σάρωση ιστολογικού πλακιδίου};
+
+        \node[box,fill=blue!12] (catalogue) at (-2.65,-3.3)
+            {Εγγραφή στον ηλεκτρονικό κατάλογο};
+        \node[box,fill=blue!12] (image) at (2.65,-3.3)
+            {Ψηφιακή εικόνα για ερευνητική ανάλυση};
+
+        \draw[flow] (sample.south) -- (record.north);
+        \draw[flow] (sample.south) -- (scan.north);
+        \draw[flow] (record) -- (catalogue);
+        \draw[flow] (scan) -- (image);
+    \end{tikzpicture}
+    \caption[Ηλεκτρονική καταχώριση και ψηφιοποίηση δείγματος ιστού]
+    {Ηλεκτρονική καταχώριση ενός δείγματος ιστού και παραγωγή
+    ψηφιακής εικόνας από αντίστοιχο ιστολογικό πλακίδιο.
+    Σχηματική απόδοση της παρούσας εργασίας.}
+    \label{fig:sample-record-digital-image}
+\end{figure}
+
 \section{Ψηφιακή βιοτράπεζα: Ορισμός}
 Στην παρούσα εργασία, η διάκριση μεταξύ συμβατικών, αμιγώς ψηφιακών και υβριδικών βιοτραπεζών βασίζεται στο είδος του υλικού που κάθε υποδομή διαθέτει για ερευνητική χρήση. 
 Η διάκριση αυτή έχει πρακτική σημασία, καθώς το διαθέσιμο υλικό καθορίζει τι μπορεί να ζητήσει ο ερευνητής από τη βιοτράπεζα και ποιες αναλύσεις μπορεί να πραγματοποιήσει.
@@ -312,6 +346,40 @@
 όπως το είδος της εξέτασης ή ο τύπος του ιστού, χωρίς να χρειάζεται να
 ανοίξει κάθε αρχείο της συλλογής \cite{im2019biobank,esr2015imaging}.
 
+\begin{figure}[htbp]
+    \centering
+    \begin{tikzpicture}[
+        box/.style={
+            draw=blue!55!black, fill=blue!5, rounded corners=2pt,
+            text width=3.2cm, minimum height=2.1cm,
+            inner sep=4pt, align=center, font=\small
+        },
+        link/.style={{Stealth[length=2mm]}-{Stealth[length=2mm]},
+                     thick, draw=blue!55!black}
+    ]
+        \node[box] (archive) at (0,0) {
+            \textbf{Αποθετήριο αρχείων}\\[3pt]
+            Φύλαξη της ψηφιακής εικόνας
+        };
+        \node[box] (metadata) at (4.15,0) {
+            \textbf{Βάση μεταδεδομένων}\\[3pt]
+            Περιγραφή της εικόνας και σύνδεση με το αρχείο
+        };
+        \node[box] (catalogue) at (8.3,0) {
+            \textbf{Κατάλογος}\\[3pt]
+            Αναζήτηση συλλογών και προβολή περιγραφών
+        };
+
+        \draw[link] (archive) -- (metadata);
+        \draw[link] (metadata) -- (catalogue);
+    \end{tikzpicture}
+    \caption[Αποθετήριο αρχείων, μεταδεδομένα και κατάλογος]
+    {Ενδεικτική σύνδεση αποθετηρίου αρχείων, βάσης μεταδεδομένων
+    και καταλόγου για τη διαχείριση μιας συλλογής εικόνων.
+    Σχηματική απόδοση της παρούσας εργασίας.}
+    \label{fig:digital-biobank-storage-catalogue}
+\end{figure}
+
 Η διαχείριση συνεχίζεται και μετά την αρχική καταχώριση. Όταν διορθώνεται
 μια κλινική εγγραφή ή παράγεται νέα εκδοχή ενός συνόλου δεδομένων,
 καταγράφονται η αλλαγή και η ημερομηνία της. Αν ένα σύνολο δεδομένων
@@ -501,3 +569,44 @@
 αρχείων, εφόσον δεν υπάρχει υποχρέωση περαιτέρω διατήρησής τους.
 Η τελική απόφαση και οι ενέργειες που πραγματοποιήθηκαν καταγράφονται
 \cite{isber2023}.
+
+\begin{figure}[htbp]
+    \centering
+    \begin{tikzpicture}[
+        box/.style={
+            draw=blue!55!black, fill=blue!5, rounded corners=2pt,
+            text width=4.8cm, minimum height=1.2cm,
+            inner sep=4pt, align=center, font=\small
+        },
+        flow/.style={-{Stealth[length=2mm]}, thick, draw=blue!55!black}
+    ]
+        \node[box] (closure) at (0,0)
+            {\textbf{Παύση λειτουργίας της βιοτράπεζας}};
+        \node[box] (review) at (0,-1.8)
+            {Έλεγχος όρων χρήσης και υποχρεώσεων διατήρησης};
+        \node[box] (hold) at (0,-3.6)
+            {Προσωρινή φύλαξη, όπου απαιτείται};
+
+        \node[box,fill=blue!12] (transfer) at (-2.95,-5.7) {
+            \textbf{Μεταφορά σε κατάλληλο φορέα}\\[3pt]
+            Εφόσον επιτρέπεται η μεταφορά και ο φορέας μπορεί
+            να αναλάβει τη συλλογή
+        };
+        \node[box,fill=blue!12] (dispose) at (2.95,-5.7) {
+            \textbf{Ασφαλής καταστροφή ή διαγραφή}\\[3pt]
+            Εφόσον δεν υπάρχει υποχρέωση περαιτέρω διατήρησης
+            και αποφασιστεί η οριστική απόσυρση
+        };
+
+        \draw[flow] (closure) -- (review);
+        \draw[flow] (review) -- (hold);
+        \draw[flow] (hold.south) -- (transfer.north);
+        \draw[flow] (hold.south) -- (dispose.north);
+    \end{tikzpicture}
+    \caption[Διαχείριση συλλογής μετά την παύση λειτουργίας]
+    {Ενδεικτικές ενέργειες για τη διαχείριση μιας συλλογής
+    μετά την παύση λειτουργίας της βιοτράπεζας.
+    Σχηματική απόδοση με βάση τις οδηγίες του \en{ISBER}
+    \cite{isber2023}.}
+    \label{fig:biobank-closure-workflow}
+\end{figure}

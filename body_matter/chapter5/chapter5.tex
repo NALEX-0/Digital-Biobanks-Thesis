@@ -88,6 +88,36 @@
 πληρότητας των μεταδεδομένων για τον εντοπισμό
 και την αξιοποίηση των συλλογών.
 
+Το Σχήμα~\ref{fig:collection-selection-workflow} συνοψίζει τις πληροφορίες που χρειάζεται ένας ερευνητής από τον αρχικό εντοπισμό μιας συλλογής έως την προετοιμασία αιτήματος πρόσβασης.
+
+\begin{figure}[htbp]
+    \centering
+    \begin{tikzpicture}[
+        thesis workflow box/.style={draw=blue!55!black,fill=blue!5,rounded corners=2pt,
+            align=center,text width=3.10cm,minimum height=2.1cm,
+            inner sep=4pt,font=\small},
+        flow/.style={->,thick,draw=blue!55!black}
+    ]
+        \node[thesis workflow box] (find) at (0,0) {
+            \textbf{Εντοπισμός}\\[3pt]
+            Γενική κατηγορία ψηφιακού υλικού
+        };
+        \node[thesis workflow box] (assess) at (4.15,0) {
+            \textbf{Εκτίμηση καταλληλότητας}\\[3pt]
+            Χαρακτηριστικά και περιεχόμενο συλλογής
+        };
+        \node[thesis workflow box] (request) at (8.30,0) {
+            \textbf{Προετοιμασία αιτήματος}\\[3pt]
+            Διαδικασία πρόσβασης και όροι χρήσης
+        };
+        \draw[flow] (find) -- (assess);
+        \draw[flow] (assess) -- (request);
+    \end{tikzpicture}
+    \caption{Πληροφορίες που υποστηρίζουν τον εντοπισμό και την επιλογή
+    μιας ψηφιακής συλλογής για έρευνα.}
+    \label{fig:collection-selection-workflow}
+\end{figure}
+\FloatBarrier
 
 \section{Αμιγώς ψηφιακές και υβριδικές υποδομές}
 

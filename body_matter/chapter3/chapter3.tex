@@ -31,6 +31,30 @@
 πολλές καταχωρίσεις αφορούσαν την ίδια μονάδα, συνδέθηκαν
 με κοινή εγγραφή στην τελική καταγραφή.
 
+Στο Σχήμα~\ref{fig:study-workflow} παρουσιάζονται τα στάδια της μελέτης, από την αναζήτηση έως την τελική καταγραφή.
+
+\begin{figure}[htbp]
+    \centering
+    \begin{tikzpicture}[
+        thesis workflow box/.style={draw=blue!55!black,fill=blue!5,rounded corners=2pt,
+            align=center,text width=8cm,minimum height=8mm,font=\small},
+        flow/.style={->,thick,draw=blue!55!black}
+    ]
+        \node[thesis workflow box] (sources) at (0,0) {Αναζήτηση σε τέσσερις καταλόγους};
+        \node[thesis workflow box] (extract) at (0,-1.15) {Αυτοματοποιημένη εξαγωγή με \en{Python}};
+        \node[thesis workflow box] (review) at (0,-2.30) {Έλεγχος τεκμηρίωσης και κριτηρίων ένταξης};
+        \node[thesis workflow box] (link) at (0,-3.45) {Έλεγχος διπλοτύπων και σύνδεση καταχωρίσεων};
+        \node[thesis workflow box,fill=blue!15] (final) at (0,-4.60)
+            {Τελική καταγραφή και ταξινόμηση 159 πόρων};
+        \draw[flow] (sources) -- (extract);
+        \draw[flow] (extract) -- (review);
+        \draw[flow] (review) -- (link);
+        \draw[flow] (link) -- (final);
+    \end{tikzpicture}
+    \caption{Στάδια της αναζήτησης, της αξιολόγησης και της τελικής καταγραφής.}
+    \label{fig:study-workflow}
+\end{figure}
+\FloatBarrier
 
 \section{Πηγές αναζήτησης και εξαγωγή καταχωρίσεων}
 
@@ -144,6 +168,48 @@
 φυσικά δείγματα από τα οποία προέκυψαν τα δεδομένα παρέμεναν
 στις βιοτράπεζες που είχαν συνεισφέρει στη συλλογή.
 
+\begin{figure}[htbp]
+    \centering
+    \begin{tikzpicture}[
+        box/.style={
+            draw=blue!55!black, fill=blue!5, rounded corners=2pt,
+            text width=3.7cm, minimum height=1.2cm,
+            inner sep=4pt, align=center, font=\small
+        },
+        decision/.style={box,text width=5.1cm,font=\small\bfseries},
+        flow/.style={-{Stealth[length=2mm]}, thick, draw=blue!55!black},
+        branch/.style={font=\footnotesize,fill=white,inner sep=2pt}
+    ]
+        \node[decision] (evidence) at (0,0)
+            {Τεκμηριώνεται ήδη συγκροτημένη ψηφιακή ερευνητική συλλογή;};
+
+        \node[decision] (physical) at (-2.65,-2.35)
+            {Διατηρεί ο ίδιος πόρος και φυσικά βιολογικά δείγματα;};
+        \node[box] (outside) at (3.15,-2.35) {
+            Εκτός τελικής καταγραφής\\[2pt]
+            Έλεγχος για υποψήφια ή αβέβαιη περίπτωση
+        };
+
+        \node[box,fill=blue!12] (hybrid) at (-4.65,-4.55)
+            {Υβριδικός πόρος};
+        \node[box,fill=blue!12] (digital) at (0,-4.55)
+            {Αμιγώς ψηφιακός πόρος};
+
+        \draw[flow] (evidence.south west) --
+            node[branch,left] {Ναι} (physical.north);
+        \draw[flow] (evidence.south east) --
+            node[branch,right] {Δεν τεκμηριώνεται} (outside.north);
+        \draw[flow] (physical.south west) --
+            node[branch,left] {Ναι} (hybrid.north);
+        \draw[flow] (physical.south east) --
+            node[branch,right] {Όχι} (digital.north);
+    \end{tikzpicture}
+    \caption[Κριτήρια ένταξης και ταξινόμησης των πόρων]
+    {Διαδικασία ένταξης και ταξινόμησης των πόρων βάσει της
+    τεκμηρίωσης της ψηφιακής συλλογής και του υλικού που
+    διατηρεί κάθε πόρος.}
+    \label{fig:biobank-inclusion-decision}
+\end{figure}
 
 \section{Οργάνωση και ανάλυση της τελικής καταγραφής}
 
